@@ -11,6 +11,8 @@ cover: ../../assets/work/golfranch.png
 coverAlt: Golf Ranch homepage hero with golfers at a driving range
 accent: '#e6b800'
 featured: true
+# Hidden for now at Jonel's request (Nov 2026). Remove this line to show it again.
+draft: true
 order: 3
 ---
 

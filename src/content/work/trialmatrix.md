@@ -10,6 +10,7 @@ liveUrl: https://www.trialmatrix.ai/
 cover: ../../assets/work/trialmatrix.png
 coverAlt: TrialMatrix homepage hero with a courtroom background
 accent: '#d9c7a3'
+featured: true
 order: 6
 ---
 

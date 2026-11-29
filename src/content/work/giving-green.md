@@ -11,6 +11,8 @@ cover: ../../assets/work/giving-green.png
 coverAlt: Giving Green homepage hero with an illustrated landscape seen through a magnifying glass
 accent: '#3fbf7f'
 order: 7
+# Hidden for now at Jonel's request (Nov 2026). Remove this line to show it again.
+draft: true
 ---
 
 ## The project

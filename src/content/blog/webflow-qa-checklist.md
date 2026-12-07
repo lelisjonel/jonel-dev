@@ -1,9 +1,10 @@
 ---
 title: "Webflow QA Checklist: 8 Checks Before You Publish"
 description: "A Webflow QA checklist for every launch: breakpoints, CMS edge cases, forms, interactions, links, SEO settings, page speed and clean Client-First structure."
-pubDate: 2026-12-15
+pubDate: 2026-12-01
 tags: [Webflow, Client-First, SEO]
-draft: true
+cover: ./images/cover-webflow-qa-checklist.png
+coverAlt: "Cover: Webflow QA checklist, 8 checks before you publish, with a checklist of breakpoints, CMS content, forms, interactions, links, SEO, page speed and structure"
 ---
 
 Most Webflow bugs aren't hard to fix. They're hard to *notice*. A heading that
